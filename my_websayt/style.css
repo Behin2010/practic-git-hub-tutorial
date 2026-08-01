@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #000;
+}
+
+.header {
+    text-align: center;
+    background-color: green;
+    text-decoration: none;
+    margin-top: 0%;
+    margin-left: 0px;
+    margin-left: 0ch;
+    margin-bottom: 0ch;
+    color: #fff;
+    width: 713px;
+    height: 44px;
+}
+
+.back {
+    text-align: center;
+    background-color: blue;
+    text-decoration: none;
+    margin-top: 10px;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-bottom: 10px;
+    color: #fff;
+    width: 100%;
+    height: 180px;
+    border-radius: 30px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 30px;
+}
+
+.adress {
+    text-align: center;
+    background-color: cadetblue;
+    text-decoration: none;
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-right: 0px;
+    margin-bottom: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.foot {
+     text-align: center;
+    background-color: cadetblue;
+    text-decoration: none;
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-right: 0px;
+    margin-bottom: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
